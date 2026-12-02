@@ -53,7 +53,8 @@ The aim is to design and implement a 1-bit Full Adder using Synopsys EDA tool an
 ## Schematic Diagram
 ### 1. Schematic of 1-Bit Full Adder:
 
-<img width="712" height="337" alt="Screenshot 2026-11-10 155301" src="https://github.com/user-attachments/assets/3e905133-3777-445a-9e2c-e1cb69b58c72" />
+<img width="1423" height="673" alt="image" src="https://github.com/user-attachments/assets/fd1e52d2-fe8d-4868-a8df-6ae8e20f2900" />
+
 
 
 
